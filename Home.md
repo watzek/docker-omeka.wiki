@@ -14,5 +14,14 @@ pass: **omeka**
     </Directory>
 </VirtualHost>
 ```
-
+## Database config file (`db.ini`)
+```
+[database]
+host     = "localhost"
+username = "watzekdi"
+password = "watzekdi"
+dbname   = "omeka"
+prefix   = "omeka_"
+charset  = "utf8"
+```
 
